@@ -1,0 +1,30 @@
+AZARAKOR-LOTO5_90 — version 2.1.0
+
+CONTENU (tout est autonome, aucune bibliothèque externe, aucun accès internet requis après la 1re ouverture)
+  index.html, app-core.js, xlsx-lite.js   application (interface inchangée, noyau de calcul, lecteur Excel .xlsx intégré)
+  sw.js                                   service worker (cache « azarakor-2.1.0 »)
+  manifest.webmanifest + 3 icônes         installation PWA
+
+METTRE EN LIGNE (GitHub Pages, depuis le téléphone ou l'ordinateur)
+  1. Ouvrez votre dépôt sur github.com.
+  2. « Add file » puis « Upload files » : envoyez les 8 fichiers (ils remplacent les anciens du même nom).
+  3. « Commit changes ». Attendez environ 1 minute.
+  4. Ouvrez l'application deux fois : la 1re ouverture télécharge la nouvelle version, un bandeau
+     « Une nouvelle version est installée — Recharger » peut apparaître ; la 2e ouverture l'utilise.
+
+NOUVEAUTÉ 2.1.0 : MES GRILLES
+  Générateur > « Enregistrer ces N grilles pour le prochain tirage ». À l'ajout du tirage réel (onglet Tirages),
+  l'application contrôle les grilles et affiche 5/5, 4/5, 3/5, 2/5. Détail : onglet « Mes grilles ».
+  Compte seulement les numéros trouvés ; aucune prévision. Inclus dans la sauvegarde de l'historique.
+
+VOS TIRAGES
+  Ils restent dans le stockage local de l'appareil (même clé qu'avant) : la mise à jour ne les efface pas.
+  Avant de publier, faites quand même une sauvegarde depuis la version actuelle si vous le pouvez.
+  Dans la version 2 : onglet Tirages > SAUVEGARDER TOUT L'HISTORIQUE.
+
+PUBLIER UNE VERSION FUTURE
+  Changez le numéro de version à deux endroits : « const VERSION » dans sw.js et dans index.html.
+  Le navigateur remplace alors le cache et supprime les anciens caches.
+
+LIMITES
+  Ancien format Excel .xls non pris en charge (enregistrer en .xlsx). Outil descriptif : aucune prévision.
